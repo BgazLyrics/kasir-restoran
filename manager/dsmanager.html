@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasir Restoran - Manager</title>
+    <link rel="stylesheet" href="../style/dsadmin.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h4>KASIR RESTORAN</h4>
+                <p style="font-weight: 600; font-size: small;margin-top: 10px; color: rgba(240, 248, 255, 0.532);">Role
+                    Manager</p>
+            </div>
+
+            <ul class="menu-list">
+                <li class="menu-item">
+                    <a class="menu-dashboard" href="dsmanager.html">Dashboard</a>
+                </li>
+
+                <li class="menu-item">
+                    <a class="menu-kategori" href="kategorimanager.html">Kelola Kategori</a>
+                </li>
+                <li class="menu-item">
+                    <a class="menu-produk" href="produkmanager.html">Kelola Produk</a>
+                </li>
+
+                <li class="menu-item">
+                    <a class="menu-pelanggan" href="pelangganmanager.html">Data Pelanggan</a>
+                </li>
+                <li class="menu-item">
+                    <a class="menu-transaksi" href="transaksimanager.html">Transaksi Penjualan</a>
+                </li>
+            </ul>
+
+            <div class="logout">
+                <a href="../manager.html" class="btn-logout">Logout</a>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <header class="topbar">
+                <h3>Dashboard</h3>
+                <div class="user-info">
+                    Halo, <span style="font-weight: bold;">MANAGER</span>
+                </div>
+            </header>
+
+            <div class="content-body">
+                <div class="card">
+                    <h4>Selamat Datang di Sistem Kasir</h4>
+                    <p>Ada 3 role, yaitu admin, manager, dan kasir</p>
+                    <br>
+                    <p>Jangkauan fitur masing-masing role:</p>
+                    <ul>
+                        <li><strong>Admin:</strong> Mengakses semua menu.</li>
+                        <li><strong>Manajer:</strong> Mengakses Kategori, Produk, pelanggan, dan penjualan.</li>
+                        <li><strong>Kasir:</strong> Mengakses hanya Pelanggan & Penjualan.</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
